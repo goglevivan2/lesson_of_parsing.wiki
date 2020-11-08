@@ -20,7 +20,7 @@
 
 и читать их
 `session2 = requests.Session()
-for cookies in cookies_dict:</p>
+for cookies in cookies_dict:
     session2.cookies.set(**cookies)
 profile_response2 = session2.get(profile_info,headers= header).text
 `
